@@ -91,8 +91,6 @@ circuit from the depot is the optimal route. Its length equals the network lengt
 distances is built. Held–Karp solves it exactly in O(n²·2ⁿ); brute force (O(n!)) cross-checks it on small
 instances; nearest neighbour and 2-opt show how close a fast heuristic gets.
 
-The full design, phase by phase, is in [WORKFLOW.md](WORKFLOW.md).
-
 ## Getting started
 
 **Requirements:** Python 3.10 or newer.
@@ -160,8 +158,7 @@ Add an entry to `LOCALITIES` in [`src/config.py`](src/config.py) with a bounding
 ├── scripts/                # download_data, demo_simulation, benchmark_tsp
 ├── tests/                  # pytest suite on hand-solved graphs
 ├── data/processed/         # cleaned .graphml road networks (committed)
-├── docs/images/            # screenshots used in this README
-└── WORKFLOW.md             # project plan and method, phase by phase
+└── docs/images/            # screenshots used in this README
 ```
 
 ## Limitations

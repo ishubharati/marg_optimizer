@@ -27,3 +27,6 @@ graphify-out/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Internal project plan (kept local)
+WORKFLOW.md
