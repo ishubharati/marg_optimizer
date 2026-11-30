@@ -1,0 +1,18 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#17222D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#17222D"
+linkColor = "#2F5D8A"
+borderColor = "#D5DBE1"
+showWidgetBorder = true
+baseRadius = "6px"
+font = "Overpass:https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600&display=swap"
+headingFontWeights = [600, 500, 500]
+headingFontSizes = ["2.25rem", "1.375rem", "1.125rem"]
+chartCategoricalColors = ["#2F5D8A", "#D62839", "#F0A202", "#1B8A5A", "#5A6876"]
+
