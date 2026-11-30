@@ -98,8 +98,8 @@ The full design, phase by phase, is in [WORKFLOW.md](WORKFLOW.md).
 **Requirements:** Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/ishubharati/marg_optimizer.git
+cd https://github.com/ishubharati/marg_optimizer
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
